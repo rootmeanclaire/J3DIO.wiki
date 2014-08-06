@@ -1,0 +1,1 @@
+Although all of the compiler's code is under the [MIT License](http://choosealicense.com/licenses/mit/), this wiki and all of its content is in the [Public Domain](http://choosealicense.com/licenses/unlicense/)!
