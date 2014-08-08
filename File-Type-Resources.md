@@ -1,54 +1,43 @@
-`.obj`
-------
+####`.obj`####
  * [Wikipedia][1]
  * [FileFormat.info][2]
  * [PaulBorke.net][3]
 
-`.mtl`
-------
+####`.mtl`####
  * [Wikipedia][4]
  * [FileFormat.info][5]
  * [PaulBorke.net][6]
 
-`.raw`
-------
+####`.raw`####
  * [StackOverflow][7]
  * [CoreyMathews.com][8]
 
-`.ply`
-------
+####`.ply`####
  * [Wikipedia][9]
  * [PaulBorke.net][10]
  * [dcs.ed.ac.uk][11]
 
-`.stl`
-------
+####`.stl`####
  * [Wikipedia][12]
  * [PaulBorke.net][13]
 
-`.fbx`
-------
+####`.fbx`####
  * [Autodesk.com][14]
  * [Blender Developer Blog][15]
 
-`.dae`
-------
+####`.dae`####
  * [Official Specification][16]
 
-`.x`
-----
+####`.x`####
  * [PaulBorke.net][17]
 
-`.ase`
-------
+####`.ase`####
  * [PaulBorke.net][18]
 
-`.asc`
-------
+####`.asc`####
  * [PaulBorke.net][19]
 
-`.3ds`
-------
+####`.3ds`####
  * [PaulBorke.net][20]
  * [FileFormat.info][21]
 
