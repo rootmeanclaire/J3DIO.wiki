@@ -1,4 +1,4 @@
-This wiki isn't ready yet; until then, check out the [`README.md`][1] and [homepage][2].
+This wiki doesn't have a homepage yet; until then, check out the [`README.md`][1] and [homepage][2].
 
 
 
