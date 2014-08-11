@@ -28,18 +28,20 @@
 ####`.dae`####
  * [Official Specification][16]
 
+###`.amf`###
+ * [Wikipedia][17]
 ####`.x`####
- * [PaulBorke.net][17]
-
-####`.ase`####
  * [PaulBorke.net][18]
 
-####`.asc`####
+####`.ase`####
  * [PaulBorke.net][19]
 
-####`.3ds`####
+####`.asc`####
  * [PaulBorke.net][20]
- * [FileFormat.info][21]
+
+####`.3ds`####
+ * [PaulBorke.net][21]
+ * [FileFormat.info][22]
 
 
 
@@ -66,11 +68,13 @@
 
  [16]: http://www.khronos.org/files/collada_spec_1_5.pdf
 
- [17]: http://paulbourke.net/dataformats/directx/
+ [17]: http://en.wikipedia.org/wiki/Additive_Manufacturing_File_Format
 
- [18]: http://paulbourke.net/dataformats/ase/
+ [18]: http://paulbourke.net/dataformats/directx/
 
- [19]: http://paulbourke.net/dataformats/asc/
+ [19]: http://paulbourke.net/dataformats/ase/
 
- [20]: http://paulbourke.net/dataformats/3ds/
- [21]: http://www.fileformat.info/format/3ds/egff.htm
+ [20]: http://paulbourke.net/dataformats/asc/
+
+ [21]: http://paulbourke.net/dataformats/3ds/
+ [22]: http://www.fileformat.info/format/3ds/egff.htm
