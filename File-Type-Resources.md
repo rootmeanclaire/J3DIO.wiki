@@ -28,7 +28,7 @@
 ####`.dae`####
  * [Official Specification][16]
 
-###`.amf`###
+####`.amf`####
  * [Wikipedia][17]
 
 ####`.x`####
