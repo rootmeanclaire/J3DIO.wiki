@@ -8,7 +8,7 @@ Your code should be
 ```java
 ObjModel model;
 ```
-Furthermore, the file that you want to load will be referred to as `yourfile.ext`;
+Furthermore, the file that you want to load will be referred to as `yourfile.ext`.
 
 
 ---
