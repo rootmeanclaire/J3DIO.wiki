@@ -30,4 +30,4 @@ That's it!
 
  [1]: https://github.com/FracturedRetina/J3DIO/wiki/File-Type-Support
  [2]: #
- [3]: #
+ [3]: https://github.com/FracturedRetina/J3DIO/wiki/Tutorial-2:-Exporting-Files
