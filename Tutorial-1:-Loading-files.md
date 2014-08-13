@@ -24,5 +24,10 @@ try {
 ```
 That's it!
 
+---
+
+[<< Prev Tutorial][2] . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . [Next Tutorial >>][3]
 
  [1]: https://github.com/FracturedRetina/J3DIO/wiki/File-Type-Support
+ [2]: #
+ [3]: #
