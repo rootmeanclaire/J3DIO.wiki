@@ -2,4 +2,5 @@
 |------------------|----------------------|
 | 1.0              | 2.1                  |
 
-###[Further Reading](https://github.com/FracturedRetina/J3DIO/wiki/File-Type-Resources#obj)###
+###See Also###
+ * [File Type Resources](https://github.com/FracturedRetina/J3DIO/wiki/File-Type-Resources#obj)
