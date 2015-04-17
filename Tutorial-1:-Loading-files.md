@@ -18,7 +18,7 @@ Loading files is fairly simple with J3DIO.
 _Ext_Model model = null;
 try {
 	model = new _Ext_Model(new File("yourfile.ext"));
-} catch (Exception e) {
+} catch (IOException e) {
 	e.printStackTrace();
 }
 ```
