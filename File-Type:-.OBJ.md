@@ -2,7 +2,7 @@
 **Render Support Since:** 2.1  
 **Format:** ASCII
 
-`.obj files only store the information about a model's structure. Information about materials is stored by [`.mtl` files](https://github.com/FracturedRetina/J3DIO/wiki/File-Type:-.MTL) that accompany the `.obj`s.
+`.obj` files only store the information about a model's structure. Information about materials is stored by [`.mtl` files](https://github.com/FracturedRetina/J3DIO/wiki/File-Type:-.MTL) that accompany the `.obj`s.
 
 ###Structure###
 Faces reference vertices, texture coordinates, and parameter space vertices by the order they were defined earlier in the file.
