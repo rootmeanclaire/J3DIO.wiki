@@ -1,0 +1,1 @@
+A vertex is a representation of a point in 3D space. The name "vertex" implies that it is part of a face. Most formats represent vertices with three `float`s. They correspond, respectively, to the x, y, and z coordinates of the vertex. J3DIO represents vertices with the `Point3f` class and its children.
